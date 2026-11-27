@@ -25,6 +25,21 @@ export async function loadArchive(file = defaultArchive) {
   return groups;
 }
 
+/** 把来源分组映射包装成按来源取值的小工具，供服务装载资料时使用。 */
+export function archiveAccessor(groups) {
+  return {
+    groups,
+    entries(source) {
+      const records = groups.get(source);
+      if (!records) throw new Error(`找不到资料分类 ${source}`);
+      return [...records.entries()];
+    },
+    versioned(source) {
+      return [...this.entries(source)].map(([id, facts]) => ({ ...facts, id }));
+    }
+  };
+}
+
 async function showArchive([source, id]) {
   const groups = await loadArchive();
   if (source === undefined) {
