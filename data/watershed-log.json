@@ -1,0 +1,208 @@
+{
+  "sets": {
+    "网格归属": [
+      {
+        "id": "M26-H1",
+        "facts": {
+          "from": "2026-01-01",
+          "until": "2026-07-01",
+          "primary": {
+            "g7": "river-a",
+            "g8": "river-a",
+            "g9": "park-f"
+          },
+          "support": {
+            "g8": [
+              "park-f"
+            ],
+            "g9": [
+              "river-a"
+            ]
+          }
+        }
+      },
+      {
+        "id": "M26-H2",
+        "facts": {
+          "from": "2026-07-01",
+          "until": "2027-01-01",
+          "primary": {
+            "g7": "river-a",
+            "g8": "river-b",
+            "g9": "wetland-c"
+          },
+          "support": {
+            "g8": [
+              "park-f"
+            ],
+            "g9": [
+              "park-f"
+            ]
+          }
+        }
+      },
+      {
+        "id": "M27-H1",
+        "facts": {
+          "from": "2027-01-01",
+          "until": "2027-07-01",
+          "primary": {
+            "g7": "river-a",
+            "g8": "river-b",
+            "g9": "wetland-c",
+            "g10": "wetland-c"
+          },
+          "support": {
+            "g9": [
+              "river-b"
+            ]
+          }
+        }
+      }
+    ],
+    "巡查观测": [
+      {
+        "id": "OB1",
+        "facts": {
+          "recordedOn": "2026-06-25",
+          "observer": "surveyor-21",
+          "objectRef": "hab-4",
+          "confirmedGrid": [
+            "g7",
+            "g8"
+          ],
+          "uncertainGrid": [
+            "g9"
+          ],
+          "restricted": true
+        }
+      },
+      {
+        "id": "OB2",
+        "facts": {
+          "recordedOn": "2026-06-27",
+          "observer": "surveyor-35",
+          "objectRef": "hab-4",
+          "confirmedGrid": [
+            "g8",
+            "g9"
+          ],
+          "uncertainGrid": [],
+          "restricted": true
+        }
+      },
+      {
+        "id": "OB3",
+        "facts": {
+          "recordedOn": "2026-06-28",
+          "observer": "surveyor-35",
+          "objectRef": "hab-18",
+          "confirmedGrid": [
+            "g8"
+          ],
+          "uncertainGrid": [],
+          "restricted": false
+        }
+      },
+      {
+        "id": "OB4",
+        "facts": {
+          "recordedOn": "2026-06-30",
+          "observer": "surveyor-21",
+          "objectRef": "hab-4",
+          "confirmedGrid": [
+            "g7"
+          ],
+          "uncertainGrid": [
+            "g8",
+            "g9"
+          ],
+          "restricted": true,
+          "corrects": "OB1"
+        }
+      },
+      {
+        "id": "OB5",
+        "facts": {
+          "recordedOn": "2027-01-08",
+          "observer": "surveyor-74",
+          "objectRef": "hab-4",
+          "confirmedGrid": [
+            "g9",
+            "g10"
+          ],
+          "uncertainGrid": [],
+          "restricted": true
+        }
+      }
+    ],
+    "复查工作事实": [
+      {
+        "id": "W1",
+        "facts": {
+          "unit": "river-a",
+          "grids": [
+            "g7",
+            "g8"
+          ],
+          "observations": [
+            "OB1",
+            "OB2"
+          ],
+          "plannedOn": "2026-06-30",
+          "startedOn": "2026-06-30",
+          "completedGrid": [
+            "g7"
+          ]
+        }
+      },
+      {
+        "id": "W2",
+        "facts": {
+          "unit": "park-f",
+          "grids": [
+            "g8",
+            "g9"
+          ],
+          "observations": [
+            "OB2"
+          ],
+          "plannedOn": "2026-07-02",
+          "startedOn": null,
+          "completedGrid": []
+        }
+      },
+      {
+        "id": "W3",
+        "facts": {
+          "unit": "river-b",
+          "grids": [
+            "g8"
+          ],
+          "observations": [
+            "OB2"
+          ],
+          "plannedOn": "2026-07-03",
+          "startedOn": null,
+          "completedGrid": []
+        }
+      },
+      {
+        "id": "W4",
+        "facts": {
+          "unit": "river-b",
+          "grids": [
+            "g8"
+          ],
+          "observations": [
+            "OB2"
+          ],
+          "plannedOn": "2026-07-04",
+          "startedOn": null,
+          "completedGrid": [],
+          "handoffFrom": "river-a"
+        }
+      }
+    ]
+  }
+}
